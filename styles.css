@@ -5,6 +5,30 @@
     box-sizing: border-box;
 }
 
+.paper-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9em;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(238, 90, 36, 0.3);
+}
+
+.paper-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(238, 90, 36, 0.4);
+}
+
+.paper-icon {
+    width: 18px;
+    height: 18px;
+}
 :root {
     --primary-color: #1e40af;
     --secondary-color: #1e3a8a;
@@ -224,25 +248,28 @@ p {
     font-size: 3.5rem;
     margin-bottom: 1rem;
     line-height: 1.1;
-    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.4);
 }
 
 .hero-subtitle {
+    color: rgba(255, 255, 255, 0.857);
     font-size: 1.25rem;
     margin-bottom: 1.5rem;
     opacity: 0.95;
-    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.3);
 }
 
 .hero-description {
+    color: rgba(255, 255, 255, 0.857);
     font-size: 1.1rem;
     margin-bottom: 2rem;
     opacity: 0.9;
     line-height: 1.6;
-    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.3);
 }
 
 .hero-buttons {
+
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
@@ -1189,3 +1216,71 @@ html {
 ::-webkit-scrollbar-thumb:hover {
     background: var(--gradient-secondary);
 } 
+
+
+
+/* Leadership & Engagement Section - Simple, Cute Styling */
+.leadership {
+    padding: 3rem 0;
+    background: #f7faff;
+}
+
+.leadership-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: 1fr;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.leadership-card {
+    background: linear-gradient(135deg, #e0e7ff 0%, #f1f5ff 100%);
+    border-radius: 18px;
+    box-shadow: 0 2px 12px rgba(59,130,246,0.08);
+    padding: 2rem 1.5rem;
+    transition: box-shadow 0.2s;
+    border: none;
+}
+
+.leadership-card:hover {
+    box-shadow: 0 6px 24px rgba(59,130,246,0.10);
+}
+
+.leadership-card h3 {
+    font-size: 1.22rem;
+    font-weight: 700;
+    color: #2b349c;
+    margin-bottom: 0.3rem;
+    letter-spacing: 0.5px;
+}
+
+.leadership-period {
+    color: #64748b;
+    font-size: 0.93rem;
+    font-weight: 500;
+    margin-bottom: 0.8rem;
+    display: block;
+}
+
+.leadership-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.leadership-list li {
+    padding-left: 1.1em;
+    margin-bottom: 0.7em;
+    position: relative;
+    color: #49567c;
+    font-size: 0.98rem;
+    line-height: 1.5;
+}
+
+.leadership-list li::before {
+    content: "✨";
+    position: absolute;
+    left: 0;
+    top: 0.1em;
+    font-size: 1em;
+    color: #3b82f6;
+}
